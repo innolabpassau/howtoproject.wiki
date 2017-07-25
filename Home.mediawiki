@@ -1,0 +1,8 @@
+# Wiki Home
+
+The first wiki page!
+
+Find out which editing functions are available.
+
+How to create tables, lists and other elements?
+== add ==
